@@ -1,8 +1,8 @@
-# Assignment_W4_D4
+# Assignment_W4_D1
 
 Introduction to Numpy Analysis
 
-> git clone [github.com/FatimaZN/Assignment_W4_D4.git](https://github.com/FatimaZN/Assignment_W4_D4.git)
+> git clone [github.com/FatimaZN/Assignment_W4_D4.git](https://github.com/FatimaZN/Assignment_W4_D1.git)
 
 
 # Week 4 · Day 1 — Learn: Meet NumPy & Arrays
